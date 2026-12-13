@@ -80,6 +80,13 @@
   --gold-button: oklch(0.843 0.102 78);
   --navy: oklch(0.284 0.017 260);
   --taupe: oklch(0.731 0.044 78);
+  --social-whatsapp: oklch(0.75 0.19 150);
+  --social-instagram-yellow: oklch(0.91 0.12 96);
+  --social-instagram-orange: oklch(0.72 0.2 35);
+  --social-instagram-magenta: oklch(0.56 0.25 350);
+  --social-instagram-blue: oklch(0.52 0.2 272);
+  --social-phone: oklch(0.8 0.11 230);
+  --social-email: oklch(0.62 0.21 28);
   --peach: oklch(0.914 0.037 66);
   --hero-ground: oklch(0.913 0.044 68);
   --paper: oklch(0.978 0.014 65);
@@ -718,6 +725,50 @@ h2 {
 .social-links a:hover {
   color: var(--champagne);
   border-color: var(--champagne);
+}
+.social-links a.social-whatsapp {
+  color: var(--social-whatsapp);
+  border-color: color-mix(in oklch, var(--social-whatsapp) 55%, transparent);
+}
+.social-links a.social-instagram {
+  color: var(--ivory);
+  border-color: transparent;
+  background: radial-gradient(
+    circle at 30% 107%,
+    var(--social-instagram-yellow) 0%,
+    var(--social-instagram-yellow) 5%,
+    var(--social-instagram-orange) 45%,
+    var(--social-instagram-magenta) 60%,
+    var(--social-instagram-blue) 90%
+  );
+}
+.social-links a.social-call {
+  color: var(--social-phone);
+  border-color: color-mix(in oklch, var(--social-phone) 55%, transparent);
+}
+.social-links a.social-email {
+  color: var(--social-email);
+  border-color: color-mix(in oklch, var(--social-email) 55%, transparent);
+}
+.social-links a.social-whatsapp:hover {
+  color: var(--navy);
+  background: var(--social-whatsapp);
+  border-color: var(--social-whatsapp);
+}
+.social-links a.social-instagram:hover {
+  color: var(--ivory);
+  border-color: transparent;
+  filter: brightness(1.1);
+}
+.social-links a.social-call:hover {
+  color: var(--navy);
+  background: var(--social-phone);
+  border-color: var(--social-phone);
+}
+.social-links a.social-email:hover {
+  color: var(--navy);
+  background: var(--social-email);
+  border-color: var(--social-email);
 }
 .footer-bottom {
   max-width: 1440px;

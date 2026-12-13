@@ -19,6 +19,7 @@ import {
   Phone,
   Mail,
   MessageCircle,
+  Instagram,
   Menu,
   X,
 } from "lucide-react";
@@ -35,6 +36,13 @@ import drinkware from "../assets/gallery-drinkware.webp";
 import stationery from "../assets/gallery-stationery.webp";
 import wooden from "../assets/gallery-wooden-box.webp";
 import apparel from "../assets/gallery-apparel.webp";
+
+const whatsappMessage =
+  "Hi, I'm interested in Aura's corporate gifting services. Please share more details.";
+const whatsappUrl = (phone: string) =>
+  `https://wa.me/${phone}?text=${encodeURIComponent(whatsappMessage)}`;
+const instagramProfileUrl =
+  "https://www.instagram.com/auracorporategifting_furniture?cnvx=ZDRlcDlucDBuejdn";
 
 const collections = [
   {
@@ -399,16 +407,30 @@ export function AuraSite() {
           <div className="social-links">
             <a
               aria-label="Contact Aura on WhatsApp"
-              href="https://wa.me/919966009788"
+              href={whatsappUrl("919392998782")}
               target="_blank"
               rel="noopener noreferrer"
+              className="social-whatsapp"
             >
               <MessageCircle />
             </a>
-            <a aria-label="Call Aura" href="tel:9966009788">
+            <a
+              aria-label="Visit Aura on Instagram"
+              href={instagramProfileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="social-instagram"
+            >
+              <Instagram />
+            </a>
+            <a aria-label="Call Aura" href="tel:9966009788" className="social-call">
               <Phone />
             </a>
-            <a aria-label="Email Aura" href="mailto:auracorporates9966@gmail.com">
+            <a
+              aria-label="Email Aura"
+              href="mailto:auracorporates9966@gmail.com"
+              className="social-email"
+            >
               <Mail />
             </a>
           </div>
@@ -494,11 +516,11 @@ export function AuraSite() {
           create something thoughtful and memorable.
         </p>
         <div className="contact-details">
-          <a href="https://wa.me/919966009788" target="_blank" rel="noopener noreferrer">
+          <a href={whatsappUrl("919966009788")} target="_blank" rel="noopener noreferrer">
             <MessageCircle size={20} />
             <span>WhatsApp · 9966009788</span>
           </a>
-          <a href="https://wa.me/919392998782" target="_blank" rel="noopener noreferrer">
+          <a href={whatsappUrl("919392998782")} target="_blank" rel="noopener noreferrer">
             <MessageCircle size={20} />
             <span>WhatsApp · 9392998782</span>
           </a>
